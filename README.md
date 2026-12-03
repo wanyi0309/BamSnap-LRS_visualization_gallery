@@ -1,6 +1,8 @@
 # Bamsnap-LRS visual gallery
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24460447.svg)](https://doi.org/10.5281/zenodo.24460447)
 
+Bamsnap-LRS: 
+https://github.com/comery/BamSnap-LRS
 
 ## Highlight-mode synthetic validation
 
