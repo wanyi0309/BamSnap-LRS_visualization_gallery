@@ -8,4 +8,4 @@
 
 
 # Publication
-https://link.springer.com/article/10.1186/s12859-026-06800-w
+Chen, W., Yang, C., Cheng, Y. et al. BamSnap-LRS: an automated batch visualization tool for long-read sequencing alignments. BMC Bioinformatics (2026). https://doi.org/10.1186/s12859-026-06800-w
